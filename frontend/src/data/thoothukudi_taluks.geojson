@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "NAME_2": "Thoothukudi" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[78.08,8.90],[78.28,8.90],[78.28,8.75],[78.08,8.75],[78.08,8.90]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "NAME_2": "Tiruchendur" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.95,8.55],[78.20,8.55],[78.20,8.35],[77.95,8.35],[77.95,8.55]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "NAME_2": "Srivaikuntam" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.90,8.70],[78.10,8.70],[78.10,8.50],[77.90,8.50],[77.90,8.70]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "NAME_2": "Ettayapuram" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.95,9.05],[78.20,9.05],[78.20,8.85],[77.95,8.85],[77.95,9.05]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "NAME_2": "Kovilpatti" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.80,9.15],[78.05,9.15],[78.05,8.95],[77.80,8.95],[77.80,9.15]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "NAME_2": "Vilathikulam" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.70,9.35],[78.00,9.35],[78.00,9.15],[77.70,9.15],[77.70,9.35]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "NAME_2": "Ottapidaram" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.85,8.95],[78.05,8.95],[78.05,8.75],[77.85,8.75],[77.85,8.95]]]
+      }
+    }
+  ]
+}
